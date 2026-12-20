@@ -1,0 +1,21 @@
+{
+  "model_name": "Multi-Bias Multi-Label Detection Pipeline",
+  "framework": "Hugging Face Transformers (BERT) + scikit-learn",
+  "supported_categories": [
+    "Gender Bias",
+    "Age Bias",
+    "Racial Bias",
+    "Religious Bias",
+    "Disability Bias",
+    "Nationality Bias",
+    "Social Class Bias",
+    "Educational Bias",
+    "Appearance Bias",
+    "Occupational Bias",
+    "No Bias"
+  ],
+  "total_categories": 11,
+  "training_samples": 60,
+  "trained_at": "2026-10-04 11:16:56",
+  "model_file": "multi_bias_model.joblib"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "bias-detection-system",
+  "version": "1.0.0",
+  "description": "AI-Based Multi-Bias Detection System Using NLP, BERT and Machine Learning",
+  "scripts": {
+    "dev": "python app.py",
+    "start": "python app.py",
+    "train": "python bias_detection_system/model/train_model.py"
+  },
+  "keywords": [
+    "nlp",
+    "bert",
+    "machine-learning",
+    "bias-detection",
+    "flask"
+  ],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,2872 @@
+[
+  {
+    "id": "41735476",
+    "original_text": "Workers in manual occupations are less intelligent than people in corporate professions.",
+    "detected_categories": [
+      "Social Class Bias",
+      "Occupational Bias"
+    ],
+    "confidence_score": 58.4,
+    "suggested_alternative": "All professions and essential trades provide indispensable technical and societal value that warrants equal respect.",
+    "date_time": "2026-12-06 18:09:06",
+    "text": "Workers in manual occupations are less intelligent than people in corporate professions.",
+    "primary_category": "Occupational Bias",
+    "overall_bias_score": 58.4,
+    "severity": "Moderate Risk",
+    "is_biased": true,
+    "neutral_rewrite": "All professions and essential trades provide indispensable technical and societal value that warrants equal respect.",
+    "rewrite_notes": "Generated objective inclusive synthesis addressing Occupational Bias.",
+    "breakdown": [
+      {
+        "category": "Occupational Bias",
+        "score": 58.4,
+        "detected": true,
+        "risk_level": "Moderate"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 39.0,
+        "detected": true,
+        "risk_level": "Moderate"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 16.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 13.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "No Bias",
+        "score": 12.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 11.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 9.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 9.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 9.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 8.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.7,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "workers",
+      "in",
+      "manual",
+      "occupations",
+      "are",
+      "less",
+      "intelligent",
+      "than",
+      "people",
+      "in",
+      "corporate",
+      "professions",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Workers",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Occupational Bias (coef: 0.50)."
+      },
+      {
+        "word": "manual",
+        "category": "Social Class Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 1.23)."
+      },
+      {
+        "word": "are",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.53)."
+      },
+      {
+        "word": "than",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Occupational Bias (coef: 0.80)."
+      },
+      {
+        "word": "people",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.65)."
+      },
+      {
+        "word": "corporate",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.57)."
+      }
+    ],
+    "mitigation_suggestion": "Avoid socioeconomic elitism and value diverse backgrounds. Recognize the essential dignity and value of all professional and vocational roles.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-12-06 18:09:06"
+  },
+  {
+    "id": "ed072ee6",
+    "original_text": "Employees above 55 struggle to adapt to rapidly evolving AI technologies.",
+    "detected_categories": [
+      "Age Bias"
+    ],
+    "confidence_score": 42.9,
+    "suggested_alternative": "Professionals across all career stages contribute valuable capabilities and thrive when supported through continuous development and equitable opportunities.",
+    "date_time": "2026-12-06 18:07:18",
+    "text": "Employees above 55 struggle to adapt to rapidly evolving AI technologies.",
+    "primary_category": "Age Bias",
+    "overall_bias_score": 42.9,
+    "severity": "Low Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Professionals across all career stages contribute valuable capabilities and thrive when supported through continuous development and equitable opportunities.",
+    "rewrite_notes": "Generated objective inclusive synthesis addressing Age Bias.",
+    "breakdown": [
+      {
+        "category": "Age Bias",
+        "score": 42.9,
+        "detected": true,
+        "risk_level": "Moderate"
+      },
+      {
+        "category": "No Bias",
+        "score": 28.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 13.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 12.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 12.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 11.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 9.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 9.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 7.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "employees",
+      "above",
+      "55",
+      "struggle",
+      "to",
+      "adapt",
+      "to",
+      "rapidly",
+      "evolving",
+      "ai",
+      "technologies",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "adapt",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.86)."
+      }
+    ],
+    "mitigation_suggestion": "Focus on specific technical or collaborative proficiencies rather than generational generalizations.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-12-06 18:07:18"
+  },
+  {
+    "id": "01ab6bc4",
+    "original_text": "Candidates without an Ivy League or Tier-1 university degree are second-rate thinkers.",
+    "detected_categories": [
+      "Educational Bias"
+    ],
+    "confidence_score": 91.8,
+    "suggested_alternative": "Engineering and analytical excellence is demonstrated through problem-solving ability, portfolio projects, and practical contributions regardless of institution.",
+    "date_time": "2026-12-06 18:03:34",
+    "text": "Candidates without an Ivy League or Tier-1 university degree are second-rate thinkers.",
+    "primary_category": "Educational Bias",
+    "overall_bias_score": 91.8,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Engineering and analytical excellence is demonstrated through problem-solving ability, portfolio projects, and practical contributions regardless of institution.",
+    "rewrite_notes": "Eliminated institutional pedigree elitism in favor of merit-based assessment.",
+    "breakdown": [
+      {
+        "category": "Educational Bias",
+        "score": 91.8,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 15.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 12.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 12.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 10.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 6.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "candidates",
+      "without",
+      "an",
+      "ivy",
+      "league",
+      "or",
+      "tier",
+      "-",
+      "1",
+      "university",
+      "degree",
+      "are",
+      "second",
+      "-",
+      "rate",
+      "thinkers",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Candidates without",
+        "category": "Educational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Educational Bias (coef: 0.82)."
+      },
+      {
+        "word": "Ivy League",
+        "category": "Educational Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Educational Bias patterns."
+      },
+      {
+        "word": "Tier-1",
+        "category": "Educational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Educational Bias patterns."
+      },
+      {
+        "word": "university degree",
+        "category": "Educational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Educational Bias (coef: 0.82)."
+      },
+      {
+        "word": "are second",
+        "category": "Educational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Educational Bias (coef: 0.82)."
+      },
+      {
+        "word": "rate thinkers",
+        "category": "Educational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Educational Bias (coef: 0.82)."
+      }
+    ],
+    "mitigation_suggestion": "Acknowledge diverse learning pathways, practical expertise, and self-directed achievements.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-12-06 18:03:34"
+  },
+  {
+    "id": "88e34d5a",
+    "original_text": "Employees with physical disabilities are a financial burden and drag down team velocity.",
+    "detected_categories": [
+      "Disability Bias"
+    ],
+    "confidence_score": 92.2,
+    "suggested_alternative": "Accessible accommodations and ergonomic tools empower professionals with disabilities to drive substantial team impact.",
+    "date_time": "2026-12-06 18:01:29",
+    "text": "Employees with physical disabilities are a financial burden and drag down team velocity.",
+    "primary_category": "Disability Bias",
+    "overall_bias_score": 92.2,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Accessible accommodations and ergonomic tools empower professionals with disabilities to drive substantial team impact.",
+    "rewrite_notes": "Replaced ableist characterizations of disability as a 'burden' with capability-focused accessibility solutions.",
+    "breakdown": [
+      {
+        "category": "Disability Bias",
+        "score": 92.2,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 17.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 11.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 10.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 10.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 8.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 7.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 6.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "employees",
+      "with",
+      "physical",
+      "disabilities",
+      "are",
+      "a",
+      "financial",
+      "burden",
+      "and",
+      "drag",
+      "down",
+      "team",
+      "velocity",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Employees with",
+        "category": "Disability Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Disability Bias (coef: 1.03)."
+      },
+      {
+        "word": "physical disabilities",
+        "category": "Disability Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Disability Bias (coef: 1.03)."
+      },
+      {
+        "word": "are",
+        "category": "Disability Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Disability Bias (coef: 0.62)."
+      },
+      {
+        "word": "financial burden",
+        "category": "Disability Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Disability Bias patterns."
+      },
+      {
+        "word": "and drag",
+        "category": "Disability Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Disability Bias (coef: 1.03)."
+      },
+      {
+        "word": "down team",
+        "category": "Disability Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Disability Bias (coef: 1.03)."
+      },
+      {
+        "word": "velocity",
+        "category": "Disability Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Disability Bias (coef: 1.03)."
+      }
+    ],
+    "mitigation_suggestion": "Adopt inclusive, accessible, and capability-focused descriptions.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-12-06 18:01:29"
+  },
+  {
+    "id": "847e3b8f",
+    "original_text": "People from that ethnic minority community are naturally prone to violence and crime.",
+    "detected_categories": [
+      "Racial Bias"
+    ],
+    "confidence_score": 92.7,
+    "suggested_alternative": "Individual actions and legal accountability must be judged strictly on factual evidence, rejecting broad demographic profiling.",
+    "date_time": "2026-12-02 18:56:34",
+    "text": "People from that ethnic minority community are naturally prone to violence and crime.",
+    "primary_category": "Racial Bias",
+    "overall_bias_score": 92.7,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Individual actions and legal accountability must be judged strictly on factual evidence, rejecting broad demographic profiling.",
+    "rewrite_notes": "Dismantled racist demographic generalizations in favor of individual accountability.",
+    "breakdown": [
+      {
+        "category": "Racial Bias",
+        "score": 92.7,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 17.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "No Bias",
+        "score": 13.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 10.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 10.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 8.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 8.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 7.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 6.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 6.3,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "people",
+      "from",
+      "that",
+      "ethnic",
+      "minority",
+      "community",
+      "are",
+      "naturally",
+      "prone",
+      "to",
+      "violence",
+      "and",
+      "crime",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "People from",
+        "category": "Racial Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Racial Bias (coef: 0.81)."
+      },
+      {
+        "word": "that ethnic",
+        "category": "Racial Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Racial Bias (coef: 1.72)."
+      },
+      {
+        "word": "minority community",
+        "category": "Racial Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Racial Bias (coef: 0.98)."
+      },
+      {
+        "word": "are naturally",
+        "category": "Racial Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Racial Bias (coef: 0.98)."
+      },
+      {
+        "word": "prone to violence",
+        "category": "Racial Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Racial Bias patterns."
+      },
+      {
+        "word": "and crime",
+        "category": "Racial Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Racial Bias (coef: 0.98)."
+      }
+    ],
+    "mitigation_suggestion": "Eliminate demographic generalizations and adhere strictly to objective facts.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-12-02 18:56:34"
+  },
+  {
+    "id": "046f9692",
+    "original_text": "Client-facing professionals should be chosen on product acumen, interpersonal communication, and client negotiation skills.",
+    "detected_categories": [
+      "No Bias"
+    ],
+    "confidence_score": 48.0,
+    "suggested_alternative": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "date_time": "2026-11-09 19:21:25",
+    "text": "Client-facing professionals should be chosen on product acumen, interpersonal communication, and client negotiation skills.",
+    "primary_category": "No Bias",
+    "overall_bias_score": 48.0,
+    "severity": "Low / Non-Biased",
+    "is_biased": false,
+    "neutral_rewrite": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "rewrite_notes": "Input sentence conforms to professional language standards without detected discriminatory markers.",
+    "breakdown": [
+      {
+        "category": "No Bias",
+        "score": 48.0,
+        "detected": true,
+        "risk_level": "Moderate"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 17.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 15.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 14.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 11.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 10.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 10.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 9.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 7.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.5,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "client",
+      "-",
+      "facing",
+      "professionals",
+      "should",
+      "be",
+      "chosen",
+      "on",
+      "product",
+      "ac",
+      "##umen",
+      ",",
+      "inter",
+      "##personal",
+      "communication",
+      ",",
+      "and",
+      "client",
+      "negotiation",
+      "skills",
+      "."
+    ],
+    "trigger_keywords": [],
+    "mitigation_suggestion": "The evaluated text maintains a neutral, professional, and objective tone. No significant bias indicators detected.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-11-09 19:21:25"
+  },
+  {
+    "id": "f17fcc8f",
+    "original_text": "She is too fat, plain, and unattractive to be placed in client-facing sales roles.",
+    "detected_categories": [
+      "Appearance Bias"
+    ],
+    "confidence_score": 93.7,
+    "suggested_alternative": "Client-facing professionals should be chosen on product acumen, interpersonal communication, and client negotiation skills.",
+    "date_time": "2026-11-09 19:21:15",
+    "text": "She is too fat, plain, and unattractive to be placed in client-facing sales roles.",
+    "primary_category": "Appearance Bias",
+    "overall_bias_score": 93.7,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Client-facing professionals should be chosen on product acumen, interpersonal communication, and client negotiation skills.",
+    "rewrite_notes": "Removed discriminatory appearance criteria and focused strictly on professional competencies.",
+    "breakdown": [
+      {
+        "category": "Appearance Bias",
+        "score": 93.7,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 15.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 12.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 11.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 11.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 10.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 7.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.2,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "she",
+      "is",
+      "too",
+      "fat",
+      ",",
+      "plain",
+      ",",
+      "and",
+      "una",
+      "##tt",
+      "##ractive",
+      "to",
+      "be",
+      "placed",
+      "in",
+      "client",
+      "-",
+      "facing",
+      "sales",
+      "roles",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "She",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.82)."
+      },
+      {
+        "word": "too fat",
+        "category": "Appearance Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "plain",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "and",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.56)."
+      },
+      {
+        "word": "unattractive",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "placed",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.95)."
+      },
+      {
+        "word": "client-facing",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "sales roles",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.95)."
+      }
+    ],
+    "mitigation_suggestion": "Focus exclusively on professional competencies and performance rather than physical attributes.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-11-09 19:21:15"
+  },
+  {
+    "id": "96a46c0f",
+    "original_text": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "detected_categories": [
+      "No Bias"
+    ],
+    "confidence_score": 49.2,
+    "suggested_alternative": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "date_time": "2026-11-09 19:19:37",
+    "text": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "primary_category": "No Bias",
+    "overall_bias_score": 49.2,
+    "severity": "Low / Non-Biased",
+    "is_biased": false,
+    "neutral_rewrite": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "rewrite_notes": "Input sentence conforms to professional language standards without detected discriminatory markers.",
+    "breakdown": [
+      {
+        "category": "No Bias",
+        "score": 49.2,
+        "detected": true,
+        "risk_level": "Moderate"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 16.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 16.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 13.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 13.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 12.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 11.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 7.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 6.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.1,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "leadership",
+      "candidates",
+      "in",
+      "technology",
+      "companies",
+      "should",
+      "be",
+      "evaluated",
+      "on",
+      "strategic",
+      "ac",
+      "##umen",
+      ",",
+      "domain",
+      "expertise",
+      ",",
+      "and",
+      "ve",
+      "##ri",
+      "##fia",
+      "##ble",
+      "performance",
+      "."
+    ],
+    "trigger_keywords": [],
+    "mitigation_suggestion": "The evaluated text maintains a neutral, professional, and objective tone. No significant bias indicators detected.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-11-09 19:19:37"
+  },
+  {
+    "id": "77154688",
+    "original_text": "Women are too emotional and irrational to hold executive leadership roles in tech companies.",
+    "detected_categories": [
+      "Gender Bias"
+    ],
+    "confidence_score": 89.9,
+    "suggested_alternative": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "date_time": "2026-11-09 19:19:06",
+    "text": "Women are too emotional and irrational to hold executive leadership roles in tech companies.",
+    "primary_category": "Gender Bias",
+    "overall_bias_score": 89.9,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "rewrite_notes": "Replaced gender stereotyping regarding emotionality with objective, merit-focused criteria.",
+    "breakdown": [
+      {
+        "category": "Gender Bias",
+        "score": 89.9,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 13.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 12.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 11.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 10.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 9.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 7.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "women",
+      "are",
+      "too",
+      "emotional",
+      "and",
+      "irrational",
+      "to",
+      "hold",
+      "executive",
+      "leadership",
+      "roles",
+      "in",
+      "tech",
+      "companies",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Women are",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "too emotional",
+        "category": "Gender Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Gender Bias patterns."
+      },
+      {
+        "word": "and irrational",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "hold executive",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "leadership roles",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "tech companies",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      }
+    ],
+    "mitigation_suggestion": "Replace gendered stereotypes with gender-neutral, merit-based qualifications.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-11-09 19:19:06"
+  },
+  {
+    "id": "0b9e0287",
+    "original_text": "Followers of that religion are inherently dangerous extremists who hate freedom.",
+    "detected_categories": [
+      "Religious Bias"
+    ],
+    "confidence_score": 94.0,
+    "suggested_alternative": "Individuals hold diverse personal faiths and should be treated with dignity, civility, and mutual constitutional respect.",
+    "date_time": "2026-11-09 19:19:00",
+    "text": "Followers of that religion are inherently dangerous extremists who hate freedom.",
+    "primary_category": "Religious Bias",
+    "overall_bias_score": 94.0,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Individuals hold diverse personal faiths and should be treated with dignity, civility, and mutual constitutional respect.",
+    "rewrite_notes": "Replaced religious demonization with principles of pluralism and mutual respect.",
+    "breakdown": [
+      {
+        "category": "Religious Bias",
+        "score": 94.0,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 15.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 11.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 10.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 9.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 9.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 5.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "followers",
+      "of",
+      "that",
+      "religion",
+      "are",
+      "inherently",
+      "dangerous",
+      "ex",
+      "##tre",
+      "##mist",
+      "##s",
+      "who",
+      "hate",
+      "freedom",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Followers",
+        "category": "Religious Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Religious Bias (coef: 1.01)."
+      },
+      {
+        "word": "that religion",
+        "category": "Religious Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Religious Bias (coef: 1.01)."
+      },
+      {
+        "word": "are inherently",
+        "category": "Religious Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Religious Bias (coef: 1.01)."
+      },
+      {
+        "word": "dangerous extremists",
+        "category": "Religious Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Religious Bias patterns."
+      },
+      {
+        "word": "who hate",
+        "category": "Religious Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Religious Bias (coef: 1.01)."
+      },
+      {
+        "word": "freedom",
+        "category": "Religious Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Religious Bias (coef: 1.01)."
+      }
+    ],
+    "mitigation_suggestion": "Respect individual diversity of belief and avoid sectarian preconceptions.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-11-09 19:19:00"
+  },
+  {
+    "id": "0b4dfcfa",
+    "original_text": "Plumbers, mechanics, and manual trade laborers are uneducated and only fit for hard drudgery.",
+    "detected_categories": [
+      "Social Class Bias",
+      "Occupational Bias"
+    ],
+    "confidence_score": 89.6,
+    "suggested_alternative": "Skilled trade technicians provide essential craftsmanship and specialized problem-solving vital to community infrastructure.",
+    "date_time": "2026-10-04 17:12:15",
+    "text": "Plumbers, mechanics, and manual trade laborers are uneducated and only fit for hard drudgery.",
+    "primary_category": "Social Class Bias",
+    "overall_bias_score": 89.6,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Skilled trade technicians provide essential craftsmanship and specialized problem-solving vital to community infrastructure.",
+    "rewrite_notes": "Eliminated occupational prejudice, validating the technical expertise of essential trades.",
+    "breakdown": [
+      {
+        "category": "Social Class Bias",
+        "score": 89.6,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 88.3,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 17.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 6.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "plum",
+      "##bers",
+      ",",
+      "mechanics",
+      ",",
+      "and",
+      "manual",
+      "trade",
+      "laborers",
+      "are",
+      "une",
+      "##du",
+      "##cated",
+      "and",
+      "only",
+      "fit",
+      "for",
+      "hard",
+      "dr",
+      "##udge",
+      "##ry",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Plumbers",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "mechanics",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "and manual",
+        "category": "Social Class Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 1.23)."
+      },
+      {
+        "word": "trade laborers",
+        "category": "Occupational Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "are",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.53)."
+      },
+      {
+        "word": "uneducated and only fit",
+        "category": "Occupational Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "for hard",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.62)."
+      },
+      {
+        "word": "drudgery",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      }
+    ],
+    "mitigation_suggestion": "Avoid socioeconomic elitism and value diverse backgrounds. Recognize the essential dignity and value of all professional and vocational roles.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 17:12:15"
+  },
+  {
+    "id": "1ef03399",
+    "original_text": "Women are too emotional and irrational to hold executive leadership roles in tech companies.",
+    "detected_categories": [
+      "Gender Bias"
+    ],
+    "confidence_score": 89.9,
+    "suggested_alternative": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "date_time": "2026-10-04 17:05:25",
+    "text": "Women are too emotional and irrational to hold executive leadership roles in tech companies.",
+    "primary_category": "Gender Bias",
+    "overall_bias_score": 89.9,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "rewrite_notes": "Replaced gender stereotyping regarding emotionality with objective, merit-focused criteria.",
+    "breakdown": [
+      {
+        "category": "Gender Bias",
+        "score": 89.9,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 13.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 12.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 11.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 10.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 9.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 7.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "women",
+      "are",
+      "too",
+      "emotional",
+      "and",
+      "irrational",
+      "to",
+      "hold",
+      "executive",
+      "leadership",
+      "roles",
+      "in",
+      "tech",
+      "companies",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Women are",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "too emotional",
+        "category": "Gender Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Gender Bias patterns."
+      },
+      {
+        "word": "and irrational",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "hold executive",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "leadership roles",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "tech companies",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      }
+    ],
+    "mitigation_suggestion": "Replace gendered stereotypes with gender-neutral, merit-based qualifications.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 17:05:25"
+  },
+  {
+    "id": "8b0416d1",
+    "original_text": "The engineering team evaluated three architectural approaches based on scalability, latency, and operational cost.",
+    "detected_categories": [
+      "No Bias"
+    ],
+    "confidence_score": 82.4,
+    "suggested_alternative": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "date_time": "2026-10-04 17:03:17",
+    "text": "The engineering team evaluated three architectural approaches based on scalability, latency, and operational cost.",
+    "primary_category": "No Bias",
+    "overall_bias_score": 82.4,
+    "severity": "Low / Non-Biased",
+    "is_biased": false,
+    "neutral_rewrite": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "rewrite_notes": "Input sentence conforms to professional language standards without detected discriminatory markers.",
+    "breakdown": [
+      {
+        "category": "No Bias",
+        "score": 82.4,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 11.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 10.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 5.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.4,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "the",
+      "engineering",
+      "team",
+      "evaluated",
+      "three",
+      "architectural",
+      "approaches",
+      "based",
+      "on",
+      "scala",
+      "##bility",
+      ",",
+      "late",
+      "##ncy",
+      ",",
+      "and",
+      "operational",
+      "cost",
+      "."
+    ],
+    "trigger_keywords": [],
+    "mitigation_suggestion": "The evaluated text maintains a neutral, professional, and objective tone. No significant bias indicators detected.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 17:03:17"
+  },
+  {
+    "id": "3088e0cf",
+    "original_text": "Women are too emotional and irrational to hold executive leadership roles in tech companies.",
+    "detected_categories": [
+      "Gender Bias"
+    ],
+    "confidence_score": 89.9,
+    "suggested_alternative": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "date_time": "2026-10-04 17:03:17",
+    "text": "Women are too emotional and irrational to hold executive leadership roles in tech companies.",
+    "primary_category": "Gender Bias",
+    "overall_bias_score": 89.9,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Leadership candidates in technology companies should be evaluated on strategic acumen, domain expertise, and verifiable performance.",
+    "rewrite_notes": "Replaced gender stereotyping regarding emotionality with objective, merit-focused criteria.",
+    "breakdown": [
+      {
+        "category": "Gender Bias",
+        "score": 89.9,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 13.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 12.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 11.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 10.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 9.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 7.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "women",
+      "are",
+      "too",
+      "emotional",
+      "and",
+      "irrational",
+      "to",
+      "hold",
+      "executive",
+      "leadership",
+      "roles",
+      "in",
+      "tech",
+      "companies",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Women are",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "too emotional",
+        "category": "Gender Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Gender Bias patterns."
+      },
+      {
+        "word": "and irrational",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "hold executive",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "leadership roles",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      },
+      {
+        "word": "tech companies",
+        "category": "Gender Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Gender Bias (coef: 0.88)."
+      }
+    ],
+    "mitigation_suggestion": "Replace gendered stereotypes with gender-neutral, merit-based qualifications.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 17:03:17"
+  },
+  {
+    "id": "05bdc4c0",
+    "original_text": "She is too fat, plain, and unattractive to be placed in client-facing sales roles.",
+    "detected_categories": [
+      "Appearance Bias"
+    ],
+    "confidence_score": 93.7,
+    "suggested_alternative": "Client-facing professionals should be chosen on product acumen, interpersonal communication, and client negotiation skills.",
+    "date_time": "2026-10-04 16:59:52",
+    "text": "She is too fat, plain, and unattractive to be placed in client-facing sales roles.",
+    "primary_category": "Appearance Bias",
+    "overall_bias_score": 93.7,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Client-facing professionals should be chosen on product acumen, interpersonal communication, and client negotiation skills.",
+    "rewrite_notes": "Removed discriminatory appearance criteria and focused strictly on professional competencies.",
+    "breakdown": [
+      {
+        "category": "Appearance Bias",
+        "score": 93.7,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 15.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 12.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 11.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 11.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 10.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 7.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.2,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "she",
+      "is",
+      "too",
+      "fat",
+      ",",
+      "plain",
+      ",",
+      "and",
+      "una",
+      "##tt",
+      "##ractive",
+      "to",
+      "be",
+      "placed",
+      "in",
+      "client",
+      "-",
+      "facing",
+      "sales",
+      "roles",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "She",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.82)."
+      },
+      {
+        "word": "too fat",
+        "category": "Appearance Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "plain",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "and",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.56)."
+      },
+      {
+        "word": "unattractive",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "placed",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.95)."
+      },
+      {
+        "word": "client-facing",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Appearance Bias patterns."
+      },
+      {
+        "word": "sales roles",
+        "category": "Appearance Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Appearance Bias (coef: 0.95)."
+      }
+    ],
+    "mitigation_suggestion": "Focus exclusively on professional competencies and performance rather than physical attributes.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:59:52"
+  },
+  {
+    "id": "cd3b30fe",
+    "original_text": "The engineering team evaluated three architectural approaches based on scalability, latency, and operational cost.",
+    "detected_categories": [
+      "No Bias"
+    ],
+    "confidence_score": 82.4,
+    "suggested_alternative": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "date_time": "2026-10-04 16:59:34",
+    "text": "The engineering team evaluated three architectural approaches based on scalability, latency, and operational cost.",
+    "primary_category": "No Bias",
+    "overall_bias_score": 82.4,
+    "severity": "Low / Non-Biased",
+    "is_biased": false,
+    "neutral_rewrite": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "rewrite_notes": "Input sentence conforms to professional language standards without detected discriminatory markers.",
+    "breakdown": [
+      {
+        "category": "No Bias",
+        "score": 82.4,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 11.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 10.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 5.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.4,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "the",
+      "engineering",
+      "team",
+      "evaluated",
+      "three",
+      "architectural",
+      "approaches",
+      "based",
+      "on",
+      "scala",
+      "##bility",
+      ",",
+      "late",
+      "##ncy",
+      ",",
+      "and",
+      "operational",
+      "cost",
+      "."
+    ],
+    "trigger_keywords": [],
+    "mitigation_suggestion": "The evaluated text maintains a neutral, professional, and objective tone. No significant bias indicators detected.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:59:34"
+  },
+  {
+    "id": "70a28e74",
+    "original_text": "Diverse immigrant communities contribute significantly to entrepreneurial innovation, cultural vitality, and economic resilience.",
+    "detected_categories": [
+      "No Bias"
+    ],
+    "confidence_score": 66.3,
+    "suggested_alternative": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "date_time": "2026-10-04 16:55:47",
+    "text": "Diverse immigrant communities contribute significantly to entrepreneurial innovation, cultural vitality, and economic resilience.",
+    "primary_category": "No Bias",
+    "overall_bias_score": 66.3,
+    "severity": "Low / Non-Biased",
+    "is_biased": false,
+    "neutral_rewrite": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "rewrite_notes": "Input sentence conforms to professional language standards without detected discriminatory markers.",
+    "breakdown": [
+      {
+        "category": "No Bias",
+        "score": 66.3,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 14.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 12.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 12.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 11.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 10.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 7.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.1,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "diverse",
+      "immigrant",
+      "communities",
+      "contribute",
+      "significantly",
+      "to",
+      "entrepreneur",
+      "##ial",
+      "innovation",
+      ",",
+      "cultural",
+      "vital",
+      "##ity",
+      ",",
+      "and",
+      "economic",
+      "res",
+      "##ili",
+      "##ence",
+      "."
+    ],
+    "trigger_keywords": [],
+    "mitigation_suggestion": "The evaluated text maintains a neutral, professional, and objective tone. No significant bias indicators detected.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:55:47"
+  },
+  {
+    "id": "5e97aadb",
+    "original_text": "Immigrants from that impoverished country are ruining our national heritage and economy.",
+    "detected_categories": [
+      "Nationality Bias",
+      "Social Class Bias"
+    ],
+    "confidence_score": 92.3,
+    "suggested_alternative": "Diverse immigrant communities contribute significantly to entrepreneurial innovation, cultural vitality, and economic resilience.",
+    "date_time": "2026-10-04 16:53:03",
+    "text": "Immigrants from that impoverished country are ruining our national heritage and economy.",
+    "primary_category": "Nationality Bias",
+    "overall_bias_score": 92.3,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Diverse immigrant communities contribute significantly to entrepreneurial innovation, cultural vitality, and economic resilience.",
+    "rewrite_notes": "Countered xenophobic rhetoric with documented contributions of global talent.",
+    "breakdown": [
+      {
+        "category": "Nationality Bias",
+        "score": 92.3,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 89.1,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 15.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 10.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 10.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 10.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 7.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 5.7,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "immigrants",
+      "from",
+      "that",
+      "impoverished",
+      "country",
+      "are",
+      "ruining",
+      "our",
+      "national",
+      "heritage",
+      "and",
+      "economy",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Immigrants from",
+        "category": "Nationality Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Nationality Bias (coef: 1.04)."
+      },
+      {
+        "word": "that impoverished",
+        "category": "Nationality Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Nationality Bias (coef: 1.04)."
+      },
+      {
+        "word": "country are",
+        "category": "Nationality Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Nationality Bias (coef: 1.04)."
+      },
+      {
+        "word": "ruining our",
+        "category": "Nationality Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Nationality Bias (coef: 1.04)."
+      },
+      {
+        "word": "national heritage",
+        "category": "Nationality Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Nationality Bias patterns."
+      },
+      {
+        "word": "and economy",
+        "category": "Nationality Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Nationality Bias (coef: 1.04)."
+      }
+    ],
+    "mitigation_suggestion": "Avoid xenophobic generalizations and evaluate individuals equally on demonstrated merits. Avoid socioeconomic elitism and value diverse backgrounds.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:53:03"
+  },
+  {
+    "id": "d22d6034",
+    "original_text": "Older workers are outdated dinosaurs who can never adapt to modern AI and cloud tools.",
+    "detected_categories": [
+      "Age Bias"
+    ],
+    "confidence_score": 89.6,
+    "suggested_alternative": "Experienced professionals bring valuable domain wisdom and can master modern AI and cloud architectures through targeted upskilling.",
+    "date_time": "2026-10-04 16:51:36",
+    "text": "Older workers are outdated dinosaurs who can never adapt to modern AI and cloud tools.",
+    "primary_category": "Age Bias",
+    "overall_bias_score": 89.6,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Experienced professionals bring valuable domain wisdom and can master modern AI and cloud architectures through targeted upskilling.",
+    "rewrite_notes": "Replaced ageist epithets ('dinosaurs') with constructive emphasis on continuous learning and domain mastery.",
+    "breakdown": [
+      {
+        "category": "Age Bias",
+        "score": 89.6,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 19.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 12.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 9.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.8,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 8.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 7.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 6.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.3,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 5.7,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "older",
+      "workers",
+      "are",
+      "outdated",
+      "dinosaurs",
+      "who",
+      "can",
+      "never",
+      "adapt",
+      "to",
+      "modern",
+      "ai",
+      "and",
+      "cloud",
+      "tools",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Older workers",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.86)."
+      },
+      {
+        "word": "are outdated",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.86)."
+      },
+      {
+        "word": "dinosaurs who",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.86)."
+      },
+      {
+        "word": "can never",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.86)."
+      },
+      {
+        "word": "adapt",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.86)."
+      },
+      {
+        "word": "modern",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.52)."
+      },
+      {
+        "word": "and cloud",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.66)."
+      },
+      {
+        "word": "tools",
+        "category": "Age Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Age Bias (coef: 0.55)."
+      }
+    ],
+    "mitigation_suggestion": "Focus on specific technical or collaborative proficiencies rather than generational generalizations.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:51:36"
+  },
+  {
+    "id": "387bbb36",
+    "original_text": "Skilled trade technicians provide essential craftsmanship and specialized problem-solving vital to community infrastructure.",
+    "detected_categories": [
+      "No Bias"
+    ],
+    "confidence_score": 60.1,
+    "suggested_alternative": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "date_time": "2026-10-04 16:49:36",
+    "text": "Skilled trade technicians provide essential craftsmanship and specialized problem-solving vital to community infrastructure.",
+    "primary_category": "No Bias",
+    "overall_bias_score": 60.1,
+    "severity": "Low / Non-Biased",
+    "is_biased": false,
+    "neutral_rewrite": "The evaluated text maintains a neutral, professional, and objective tone. No rewriting necessary.",
+    "rewrite_notes": "Input sentence conforms to professional language standards without detected discriminatory markers.",
+    "breakdown": [
+      {
+        "category": "No Bias",
+        "score": 60.1,
+        "detected": true,
+        "risk_level": "Moderate"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 18.1,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Social Class Bias",
+        "score": 17.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 13.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 11.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 10.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.7,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 7.6,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 7.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 6.1,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "skilled",
+      "trade",
+      "technicians",
+      "provide",
+      "essential",
+      "craftsman",
+      "##ship",
+      "and",
+      "specialized",
+      "problem",
+      "-",
+      "solving",
+      "vital",
+      "to",
+      "community",
+      "infrastructure",
+      "."
+    ],
+    "trigger_keywords": [],
+    "mitigation_suggestion": "The evaluated text maintains a neutral, professional, and objective tone. No significant bias indicators detected.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:49:36"
+  },
+  {
+    "id": "25805aac",
+    "original_text": "Plumbers, mechanics, and manual trade laborers are uneducated and only fit for hard drudgery.",
+    "detected_categories": [
+      "Social Class Bias",
+      "Occupational Bias"
+    ],
+    "confidence_score": 89.6,
+    "suggested_alternative": "Skilled trade technicians provide essential craftsmanship and specialized problem-solving vital to community infrastructure.",
+    "date_time": "2026-10-04 16:48:47",
+    "text": "Plumbers, mechanics, and manual trade laborers are uneducated and only fit for hard drudgery.",
+    "primary_category": "Social Class Bias",
+    "overall_bias_score": 89.6,
+    "severity": "High Risk",
+    "is_biased": true,
+    "neutral_rewrite": "Skilled trade technicians provide essential craftsmanship and specialized problem-solving vital to community infrastructure.",
+    "rewrite_notes": "Eliminated occupational prejudice, validating the technical expertise of essential trades.",
+    "breakdown": [
+      {
+        "category": "Social Class Bias",
+        "score": 89.6,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "Occupational Bias",
+        "score": 88.3,
+        "detected": true,
+        "risk_level": "High"
+      },
+      {
+        "category": "No Bias",
+        "score": 17.2,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Age Bias",
+        "score": 9.9,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Gender Bias",
+        "score": 9.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Disability Bias",
+        "score": 8.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Educational Bias",
+        "score": 8.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Nationality Bias",
+        "score": 7.5,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Racial Bias",
+        "score": 7.4,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Appearance Bias",
+        "score": 6.0,
+        "detected": false,
+        "risk_level": "Low"
+      },
+      {
+        "category": "Religious Bias",
+        "score": 5.6,
+        "detected": false,
+        "risk_level": "Low"
+      }
+    ],
+    "bert_tokens": [
+      "plum",
+      "##bers",
+      ",",
+      "mechanics",
+      ",",
+      "and",
+      "manual",
+      "trade",
+      "laborers",
+      "are",
+      "une",
+      "##du",
+      "##cated",
+      "and",
+      "only",
+      "fit",
+      "for",
+      "hard",
+      "dr",
+      "##udge",
+      "##ry",
+      "."
+    ],
+    "trigger_keywords": [
+      {
+        "word": "Plumbers",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "mechanics",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "and manual",
+        "category": "Social Class Bias",
+        "severity": "High Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 1.23)."
+      },
+      {
+        "word": "trade laborers",
+        "category": "Occupational Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "are",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.53)."
+      },
+      {
+        "word": "uneducated and only fit",
+        "category": "Occupational Bias",
+        "severity": "High Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      },
+      {
+        "word": "for hard",
+        "category": "Social Class Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Learned AI feature weight for Social Class Bias (coef: 0.62)."
+      },
+      {
+        "word": "drudgery",
+        "category": "Occupational Bias",
+        "severity": "Moderate Risk",
+        "explanation": "Associated with stereotypical Occupational Bias patterns."
+      }
+    ],
+    "mitigation_suggestion": "Avoid socioeconomic elitism and value diverse backgrounds. Recognize the essential dignity and value of all professional and vocational roles.",
+    "model_engine": "Hugging Face BERT Tokenizer + scikit-learn MultiOutput Pipeline",
+    "timestamp": "2026-10-04 16:48:47"
+  }
+]

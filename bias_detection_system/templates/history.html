@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Analysis History - AI-Based Multi-Bias Detection System">
+  <title>Analysis History | AI-Based Multi-Bias Detection System</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="/" class="brand-wrapper">
+        <div class="brand-icon">⚖️</div>
+        <div class="brand-text">
+          <h2>BiasGuard AI</h2>
+          <span>College Project • NLP & ML</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="/" class="nav-link">
+          <span>🏠</span> Home
+        </a>
+        <a href="/history" class="nav-link active">
+          <span>📜</span> History
+        </a>
+        <div class="badge-tag">
+          <span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:{% if using_mongo %}#10b981{% else %}#f59e0b{% endif %};"></span>
+          {{ db_status }}
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-wrapper">
+
+    <div class="history-header">
+      <div>
+        <h1 style="font-size: 2rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.25rem;">
+          Analysis <span class="gradient-text">History & Logs</span>
+        </h1>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+          Review historical text analyses, classification scores, and bias evaluation logs stored in MongoDB.
+        </p>
+      </div>
+
+      <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+        <a href="/" class="btn btn-analyze" style="padding: 0.65rem 1.25rem; font-size: 0.88rem;">
+          <span>➕</span> New Analysis
+        </a>
+        {% if records and records|length > 0 %}
+        <button id="btnClearAllHistory" class="btn btn-clear" style="padding: 0.65rem 1.25rem; font-size: 0.88rem;">
+          <span>🗑️</span> Clear History
+        </button>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- MongoDB Connection Status / Error Notification -->
+    {% if not using_mongo %}
+    <div class="mongo-status-card warning">
+      <div class="mongo-status-icon">⚠️</div>
+      <div class="mongo-status-body">
+        <h4 class="mongo-status-title">MongoDB Service Offline</h4>
+        <p class="mongo-status-msg">
+          {{ mongo_error or "Unable to connect to MongoDB at mongodb://localhost:27017/. Please verify that the MongoDB server service is started." }}
+        </p>
+        <span class="mongo-status-badge">
+          🛡️ Resilient Local Mode Active: Previous analyses loaded safely without crashing
+        </span>
+      </div>
+    </div>
+    {% else %}
+    <div class="mongo-status-card success">
+      <div class="mongo-status-icon">🍃</div>
+      <div class="mongo-status-body">
+        <h4 class="mongo-status-title">PyMongo Connected to MongoDB</h4>
+        <p class="mongo-status-msg">
+          Connected to database: <code>{{ db_name or "bias_detection_db" }}</code> &bull; Collection: <code>{{ collection_name or "analysis_history" }}</code>
+        </p>
+        <span class="mongo-status-badge success">
+          ✅ Live Database Active: {{ records|length }} evaluation record(s) persisted
+        </span>
+      </div>
+    </div>
+    {% endif %}
+
+    <!-- History Content Table (Displaying Phase 3 Required Fields) -->
+    {% if records and records|length > 0 %}
+    <div class="history-table-card">
+      <div style="overflow-x: auto;">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th style="width: 70px;">ID</th>
+              <th style="min-width: 220px;">Original Text</th>
+              <th style="min-width: 170px;">Detected Bias Categories</th>
+              <th style="width: 140px;">Confidence Score</th>
+              <th style="min-width: 260px;">Suggested Alternative</th>
+              <th style="width: 160px;">Date & Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in records %}
+            <tr>
+              <!-- 1. Record ID -->
+              <td style="font-family: monospace; font-weight: 700; color: var(--primary-purple);">
+                #{{ item.id or loop.index }}
+              </td>
+
+              <!-- 2. Original Text -->
+              <td class="text-cell" title="{{ item.original_text or item.text }}">
+                {{ item.original_text or item.text }}
+              </td>
+
+              <!-- 3. Detected Bias Categories -->
+              <td>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.35rem;">
+                  {% set cats = item.detected_categories or [item.primary_category] %}
+                  {% for cat in cats %}
+                    {% if cat == 'No Bias' %}
+                      <span class="badge-cat-tag neutral">
+                        <span>🛡️</span> No Bias
+                      </span>
+                    {% else %}
+                      <span class="badge-cat-tag biased">
+                        <span>📌</span> {{ cat }}
+                      </span>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              </td>
+
+              <!-- 4. Confidence Score -->
+              <td>
+                <div>
+                  <strong style="font-size: 1rem; color: {% if (item.confidence_score or item.overall_bias_score or 0) > 50 %}#dc2626{% else %}#059669{% endif %};">
+                    {{ item.confidence_score or item.overall_bias_score or 0 }}%
+                  </strong>
+                  <div style="margin-top: 0.2rem;">
+                    <span class="category-badge {% if item.severity == 'High Risk' %}badge-high{% elif item.severity == 'Moderate Risk' %}badge-moderate{% else %}badge-low{% endif %}" style="font-size: 0.72rem; padding: 0.15rem 0.5rem;">
+                      {{ item.severity or ("Biased" if item.is_biased else "Neutral") }}
+                    </span>
+                  </div>
+                </div>
+              </td>
+
+              <!-- 5. Suggested Alternative -->
+              <td>
+                {% if item.suggested_alternative or item.neutral_rewrite %}
+                  <div class="suggested-alt-box">
+                    <span class="suggested-alt-text">
+                      {{ item.suggested_alternative or item.neutral_rewrite }}
+                    </span>
+                    <button type="button" class="btn-copy-history-alt" data-text="{{ item.suggested_alternative or item.neutral_rewrite }}" title="Copy suggested alternative">
+                      <span>📋</span> Copy
+                    </button>
+                  </div>
+                {% else %}
+                  <span style="font-size: 0.84rem; color: #059669; font-weight: 600;">
+                    ✅ Text is neutral; no alternative required
+                  </span>
+                {% endif %}
+              </td>
+
+              <!-- 6. Date & Time -->
+              <td style="font-size: 0.82rem; color: var(--text-muted); font-weight: 500;">
+                <span>🕒</span> {{ item.date_time or item.timestamp }}
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+    {% else %}
+    <!-- Empty State -->
+    <div class="results-empty-state" style="margin-top: 2rem;">
+      <div class="empty-icon">📂</div>
+      <h3 class="empty-text">No Historical Scans Recorded</h3>
+      <p class="empty-sub">
+        You haven't performed any bias detection analyses yet. Head back to the home page, enter some text, and your results will be automatically logged here.
+      </p>
+      <div style="margin-top: 1.5rem;">
+        <a href="/" class="btn btn-analyze">
+          <span>🚀</span> Go to Detector Playground
+        </a>
+      </div>
+    </div>
+    {% endif %}
+
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toastNotice" class="toast-notice">Notice message</div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h4>AI-Based Multi-Bias Detection System Using NLP, BERT and Machine Learning</h4>
+        <p>A Comprehensive College Engineering Project in Natural Language Processing & Ethical AI</p>
+      </div>
+      <div class="tech-pills">
+        <span class="tech-pill">Python Flask</span>
+        <span class="tech-pill">MongoDB</span>
+        <span class="tech-pill">Hugging Face BERT</span>
+        <span class="tech-pill">HTML5 / CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btnClearAll = document.getElementById('btnClearAllHistory');
+      const toastNotice = document.getElementById('toastNotice');
+
+      function showToast(msg) {
+        if (!toastNotice) return;
+        toastNotice.textContent = msg;
+        toastNotice.classList.add('show');
+        setTimeout(() => toastNotice.classList.remove('show'), 2500);
+      }
+
+      if (btnClearAll) {
+        btnClearAll.addEventListener('click', async () => {
+          if (!confirm('Are you sure you want to clear all analysis history records?')) {
+            return;
+          }
+
+          try {
+            const res = await fetch('/api/clear-history', { method: 'POST' });
+            const data = await res.json();
+            if (res.ok) {
+              showToast('History records cleared');
+              setTimeout(() => window.location.reload(), 800);
+            } else {
+              showToast(data.message || 'Failed to clear history');
+            }
+          } catch (e) {
+            showToast('Error communicating with backend server');
+          }
+        });
+      }
+
+      // 1-Click Copy for Suggested Alternatives
+      document.querySelectorAll('.btn-copy-history-alt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const txt = btn.getAttribute('data-text');
+          if (txt) {
+            navigator.clipboard.writeText(txt).then(() => {
+              showToast('📋 Suggested alternative copied!');
+            }).catch(() => {
+              showToast('❌ Unable to copy to clipboard');
+            });
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
